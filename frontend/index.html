@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MasterClass Studio - Aprenda com Especialistas</title>
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/landing.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">MasterClass Studio</div>
+                <nav class="nav">
+                    <a href="#cursos">Cursos</a>
+                    <a href="#sobre">Sobre</a>
+                    <a href="#contato">Contato</a>
+                </nav>
+                <div class="auth-buttons">
+                    <a href="login.html" class="btn btn-secondary btn-sm">Login</a>
+                    <a href="register.html" class="btn btn-primary btn-sm">Cadastro</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Aprenda com Especialistas que Vivem o que Ensinam</h1>
+            <p>Cursos premium em fotografia, negócios, culinária, moda e artes</p>
+            <a href="#cursos" class="btn btn-primary btn-lg">Explorar Cursos</a>
+        </div>
+    </section>
+
+    <section id="cursos" class="cursos-section">
+        <div class="container">
+            <h2>Cursos em Destaque</h2>
+            <div class="cursos-grid" id="cursosContainer">
+                <div class="loading">Carregando cursos...</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="aprender-section">
+        <div class="container">
+            <h2>O que Você vai Aprender</h2>
+            <div class="aprender-grid">
+                <div class="aprender-card">
+                    <div class="card-icon">1</div>
+                    <h3>Técnicas Profissionais</h3>
+                    <p>Domine as técnicas utilizadas por profissionais renomados</p>
+                </div>
+                <div class="aprender-card">
+                    <div class="card-icon">2</div>
+                    <h3>Prática Hands-On</h3>
+                    <p>Aprenda fazendo com projetos reais e desafios práticos</p>
+                </div>
+                <div class="aprender-card">
+                    <div class="card-icon">3</div>
+                    <h3>Certificado Digital</h3>
+                    <p>Receba certificado ao concluir seu curso</p>
+                </div>
+                <div class="aprender-card">
+                    <div class="card-icon">4</div>
+                    <h3>Comunidade Exclusiva</h3>
+                    <p>Conecte-se com outros alunos e instrutores</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="sobre" class="sobre-section">
+        <div class="container">
+            <h2>Sobre o MasterClass Studio</h2>
+            <p>Somos uma plataforma de educação premium dedicada a oferecer cursos de alta qualidade ministrados por especialistas reconhecidos em suas áreas.</p>
+        </div>
+    </section>
+
+    <section id="contato" class="contato-section">
+        <div class="container">
+            <h2>Fique Atualizado</h2>
+            <p>Inscreva-se para receber novidades sobre novos cursos</p>
+            <form id="leadForm" class="lead-form">
+                <input type="text" id="leadName" placeholder="Seu Nome" required>
+                <input type="email" id="leadEmail" placeholder="seu@email.com" required>
+                <select id="leadInterest" required>
+                    <option value="">Selecione sua área de interesse</option>
+                    <option value="Fotografia">Fotografia</option>
+                    <option value="Negócios">Negócios</option>
+                    <option value="Culinária">Culinária</option>
+                    <option value="Moda">Moda</option>
+                    <option value="Artes">Artes</option>
+                </select>
+                <button type="submit" class="btn btn-primary">Inscrever-se</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 MasterClass Studio. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="js/utils.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/landing.js"></script>
+</body>
+</html>
